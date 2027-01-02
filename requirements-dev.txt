@@ -16,7 +16,7 @@ ansible-core==2.21.7
     #   molecule
 ansible-lint==26.11.1
     # via -r requirements-dev.in
-attrs==26.1.0
+attrs==26.2.0
     # via
     #   jsonschema
     #   referencing
@@ -93,9 +93,9 @@ platformdirs==4.16.0
     # via black
 pluggy==1.7.0
     # via molecule
-pycparser==3.12
+pycparser==3.13
     # via cffi
-pygments==2.21.0
+pygments==2.21.1
     # via rich
 pytokens==0.4.1
     # via black
@@ -121,7 +121,7 @@ rich==15.0.0
     # via
     #   enrich
     #   molecule
-rpds-py==2026.9.1
+rpds-py==2026.12.2
     # via
     #   jsonschema
     #   referencing
@@ -139,7 +139,7 @@ urllib3==2.8.1
     # via
     #   docker
     #   requests
-wcmatch==13.0.2
+wcmatch==13.0.3
     # via
     #   ansible-lint
     #   molecule
